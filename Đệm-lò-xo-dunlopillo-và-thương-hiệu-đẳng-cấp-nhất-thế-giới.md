@@ -30,7 +30,7 @@ Bảng giá sản phẩm niêm yết từ nhà sản xuất có giá 111.300.000
 
 ## Bạn mua đệm lò xo Dunlopillo ở đâu tốt nhất
 
-Hiện nay tại Hà Nội Đệm Xinh là hệ thống phân phối chăn ga gối đệm chính hãng và cao cấp lớn nhất. Tất nhiên các sản phẩm cao cấp như [Dunlopillo](https://demxinh.vn/category/dem-lo-xo/dem-lo-xo-dunlopillo/) luôn có trong hệ thống cửa hàng của chúng tôi và đợi khách hàng đến rinh về. 
+Hiện nay tại Hà Nội Đệm Xinh là hệ thống phân phối chăn ga gối đệm chính hãng và cao cấp lớn nhất. Tất nhiên các sản phẩm cao cấp như [Dunlopillo](https://dunlopillo.info) luôn có trong hệ thống cửa hàng của chúng tôi và đợi khách hàng đến rinh về. 
 
 Mua tại Đệm Xinh bạn sẽ nhận được giá tốt nhất, vì sao lại như vậy vì chúng tôi là nhà phân phối lớn, được chiết khấu lớn từ Dunlopillo chính vì vậy giá bán của chúng tôi cũng tốt nhất.
 
