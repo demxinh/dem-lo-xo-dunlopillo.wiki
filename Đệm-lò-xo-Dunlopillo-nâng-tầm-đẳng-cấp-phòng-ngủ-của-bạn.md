@@ -24,7 +24,7 @@ Cấu tạo của đệm chắc chắn bằng khung thép không gỉ, cố đ�
 
 Các sản phẩm của Đệm lò xo mà Dunlopillo có sự phân cấp phân khúc khách hàng rõ ràng, với 3 phân khúc khác nhau đó là: Bình dân, cao cấp và thượng lưu, kèm theo đó mức giá sản phẩm cũng thay đổi theo. Phân khúc giá sản phẩm sẽ ở 3 đoạn đó là < 20 triệu, từ 30 - 100 triệu và từ 100 - 300 triệu đồng.
 
-Tất cả các sản phẩm của riêng Dunlopillo khi bạn mua tại hệ thống cửa hàng của Đệm Xinh sẽ nhận được rất nhiều ưu đãi lớn như: Hỗ trợ vận chuyển toàn quốc, miễn phí vận chuyển trong bán kính 50km, bào hành miễn phí và chính hãng nhanh nhất, đổi trả sản phẩm sau 30 ngày.
+Tất cả các sản phẩm của riêng Dunlopillo khi bạn mua tại hệ thống cửa hàng của Đệm Xinh sẽ nhận được rất nhiều ưu đãi lớn như: Hỗ trợ vận chuyển toàn quốc, miễn phí vận chuyển trong bán kính 50km, bảo hành miễn phí và chính hãng nhanh nhất, đổi trả sản phẩm sau 30 ngày.
 
 Đặc biệt hơn nếu bạn đang băn khoăn muốn sở hữu một sản phẩm đệm Dunlopillo mà giá sản phẩm cao khiến bạn đang phân vân, hiện nay Đệm Xinh đang có chương trình giảm giá sốc đối với các [sản phẩm của Dunlopillo](https://dunlopillo.info/san-pham/dem-lo-xo.html) lên đến 28% cho tất cả các mặt hàng được bày bán trên kệ của chúng tôi. 
 
